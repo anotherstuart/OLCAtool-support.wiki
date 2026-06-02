@@ -8,7 +8,7 @@ OLCAtool and this documentation (plus the [[network examples]] and associated so
 [[About OLCAtool]] <br>
 [[Getting started]]<br>
 [[Basic Functions]]<br>
+[[Adding Nodes to your network]]<br>
 [[Node Functions]]<br>
-[[Adding likelihoods]] into the [[conditional probability tables]]<br>
 [[Settings]] <br>
 
