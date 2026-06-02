@@ -7,5 +7,6 @@ OLCAtool and this documentation (plus the [[network examples]] and associated so
 # Main sections
 [[Getting started]]<br>
 [[Building an influence map]]<br>
+[[OLCAtool User Manual]]<br>
 [[Adding node states]]<br>
 [[Adding likelihoods]] into the [[conditional probability tables]]<br>
