@@ -1,16 +1,16 @@
-# Screen Positioning Functions <br>
+## Screen Positioning Functions <br>
 
 You can move around the workspace by clicking and dragging on any blank area of the screen.
 You can also zoom in and out using your mouse wheel.
 
-###Bottom Left Controls###
+## Bottom Left Controls
 Zoom In (+) Zooms into the network
 Zoom Out (-) Zooms out of the network
 Center Frame Button (Square Icon) Returns the view to the center of your map/network.<br>
 
-##Whole Network Functions##
+## Whole Network Functions
 
-###File### 
+### File
 The software uses an export/import system rather than saving within the software itself. All saving is handled through your browser.
 
 To save your work:
@@ -20,7 +20,7 @@ Import the file later when you want to continue working.
 
 Under the file tab you can also completely delete the current network using the wipe/reset option (this is a non-reversible function)
 
-###View###
+### View
 You can use this to change how the map is displayed depending on your preference:
 Node Titles Only: Displays only the nodes for a cleaner view.
 Nodes with Statistics: Displays additional statistical information alongside the nodes.
