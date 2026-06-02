@@ -20,11 +20,8 @@ Center Frame Button (Square Icon) Returns the view to the center of your map/net
 The software uses an export/import system rather than saving within the software itself. All saving is handled through your browser.
 
 To save your work:
-
 Export the file.
-
 Save it to your computer.
-
 Import the file later when you want to continue working.
 
 
