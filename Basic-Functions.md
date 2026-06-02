@@ -1,7 +1,9 @@
 ## Screen Positioning Functions <br>
 
 You can move around the workspace by clicking and dragging on any blank area of the screen.
+
 You can also zoom in and out using your mouse wheel.
+
 
 ### Bottom Left Controls
 
@@ -18,14 +20,21 @@ Center Frame Button (Square Icon) Returns the view to the center of your map/net
 The software uses an export/import system rather than saving within the software itself. All saving is handled through your browser.
 
 To save your work:
+
 Export the file.
+
 Save it to your computer.
+
 Import the file later when you want to continue working.
+
 
 Under the file tab you can also completely delete the current network using the wipe/reset option (this is a non-reversible function)
 
 ### View
-You can use this to change how the map is displayed depending on your preference:
-Node Titles Only: Displays only the nodes for a cleaner view.
+Use this to change how the map is displayed depending on your preference
+
+Node Titles Only: Displays only the nodes for a clearer view.
+
 Nodes with Statistics: Displays additional statistical information alongside the nodes.
-This can be useful when using view only the nodes when working on structure. And then move to statistics mode when imputing data and probabilities.
+
+(This can be useful when using view only the nodes when working on structure. And then move to statistics mode when imputing data and probabilities)
