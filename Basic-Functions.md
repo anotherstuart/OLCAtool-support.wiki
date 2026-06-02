@@ -3,10 +3,14 @@
 You can move around the workspace by clicking and dragging on any blank area of the screen.
 You can also zoom in and out using your mouse wheel.
 
-## Bottom Left Controls
+### Bottom Left Controls
+
 Zoom In (+) Zooms into the network
+
 Zoom Out (-) Zooms out of the network
+
 Center Frame Button (Square Icon) Returns the view to the center of your map/network.<br>
+
 
 ## Whole Network Functions
 
