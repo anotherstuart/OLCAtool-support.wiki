@@ -7,8 +7,7 @@ OLCAtool and this documentation (plus the [[network examples]] and associated so
 # Main sections
 [[About OLCAtool]] <br>
 [[Getting started]]<br>
-[[Basic Functions - Screen positioning ]]<br>
-[[Whole Network Functions - Save and View]]<br>
+[[Basic Functions]]<br>
 [[Node Functions]]<br>
 [[Adding likelihoods]] into the [[conditional probability tables]]<br>
 [[Settings]] <br>
