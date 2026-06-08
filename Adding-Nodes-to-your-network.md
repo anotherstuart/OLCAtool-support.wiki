@@ -2,7 +2,7 @@
 
 _For information on inputting data into nodes and working with their settings please see the [[page]]<br><br>_
 
-## Top left Functions
+## Functions : Top left of the Screen
 
 ### Adding Node
 
