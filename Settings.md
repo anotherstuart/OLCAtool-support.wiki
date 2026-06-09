@@ -1,5 +1,3 @@
-## Settings
-
 ### Display probabilities
 As displayed in the network you can choose that probabilities display as either 
 - Decimal (0 - 1) 
