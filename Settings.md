@@ -10,7 +10,7 @@ This only affects the node view, inside node settings probabilities must be impu
 ### Node Settings Display
 When you click on a Node's settings, you can choose how this settings display comes up as either 
 - Modal (settings pop up in center of screen)
-- Drawer (settings table from the left)
+- Drawer (settings table from the right)
 
 ### Link Styles 
 Depending on aesthetic preference the links between nodes can be either 
