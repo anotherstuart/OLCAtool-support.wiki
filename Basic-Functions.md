@@ -1,6 +1,6 @@
 ## Screen Positioning Functions <br>
 
-You can move around the workspace by clicking and dragging on any blank area of the screen.
+You can move around the workspace by right-clicking and dragging on any blank area of the screen.
 
 You can also zoom in and out using your mouse wheel.
 
