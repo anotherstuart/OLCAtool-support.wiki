@@ -19,10 +19,10 @@ Center Frame Button (Square Icon) Returns the view to the center of your map/net
 ### File
 The software uses an export/import system rather than saving within the software itself. All saving is handled through your browser.
 
-To save your work:
-Export the file.
-Save it to your computer.
-Import the file later when you want to continue working.
+To save your work:<br>
+1. Export the file.<br>
+2. Save it to your computer.<br>
+3. Import the file later when you want to continue working.<br>
 
 
 Under the file tab you can also completely delete the current network using the wipe/reset option (this is a non-reversible function)
