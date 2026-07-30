@@ -47,3 +47,13 @@ Click eye icon
 
 Allows you to see the appearance of the network when no states have been marked as achieved (100%). This may be useful when ….
 
+### Scenario Testing
+
+After entering probabilities, you can experiment with different scenarios.
+
+For example:
+* See how one node affects the rest of the system.
+* Mark a state as fully active or completed to simulate a 100% occurrence.
+
+
+
