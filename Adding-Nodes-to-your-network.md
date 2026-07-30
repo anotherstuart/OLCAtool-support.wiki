@@ -1,21 +1,35 @@
-<br> This page explains the functions of creating, naming, moving, deleting and linking nodes as well as freezing their calculations or (making a stage 100% ? ) in the network. 
+<br> This page explains the functions of adding, naming, deleting, moving, and linking nodes. This page also explains how to freeze node calculations or set conditions as achieved. 
 
 _For information on inputting data into nodes and working with their settings please see the [[page]]<br><br>_
 
 ## Functions : Top left of the Screen
 
-### Adding Node
 
-Click (+)
+### Adding Nodes
+
+Click (+) to the left of the screen 
 
 Creates a new node within the network. 
 
 Nodes will come out directly on top of each other when added. Make sure to move the previous node from its immediate location before adding another.<br>
 
 
+### Naming Nodes 
+
+When adding a new node, its default name will automatically highlight in blue. This gives you the option to rename this node. 
+
+You can rename the node later at any time by clicking on node settings and then typing a new name in the bar next to 'name'. <br>
+
+
+### Moving Nodes
+Hover over the center of a node until you see a hand icon
+
+Left click and drag to reposition this node.
+
+
 ### Deleting Nodes/ Links 
 
-Click bin icon
+Click bin icon to the left of the screen
 
 Nodes and links cannot be deleted using your keyboard’s Delete key.
 
@@ -29,9 +43,10 @@ Note that there is currently no backspace function and deleted nodes cannot be r
 
 ### Pause
 
-Click pause icon
+Click pause icon to the left of the screen
 
-Freezes all automatic calculations and visual updates for the states. This is useful when you want to change multiple numbers or settings without the visuals constantly updating in real time.
+This freezes all automatic calculations and visual updates for the states.
+This is useful when you want to change multiple numbers or settings without the visuals constantly updating in real time.<br>
 
 While Pause is enabled, you can make changes without triggering recalculations. Once you press Play again, the automatic calculations resume and all visuals update based on your changes.
 
@@ -40,22 +55,12 @@ While Pause is enabled, you can make changes without triggering recalculations. 
 
 Click eye icon 
 
-Allows you to see the appearance of the network when no states have been marked as complete (?). this may be useful when ….
+Allows you to see the appearance of the network when no states have been marked as achieved (100%). this may be useful when ….
 
 <br>
 
 ## Working with Nodes in the Network 
 
-### Renaming
-
-When creating a new node, you can immediately rename it.
-
-You can rename the node again later at any time.
-
-### Moving Nodes
-Hover over the center of a node until you see a hand icon
-
-Click and drag to reposition the node.
 
 
 ### Creating Links between nodes 
