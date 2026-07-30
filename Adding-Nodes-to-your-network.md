@@ -1,4 +1,4 @@
-<br> This page explains the functions of adding, naming, deleting, moving, and linking nodes. This page also explains how to freeze node calculations or set conditions as achieved. 
+<br> This page explains the basic functions of adding, naming, deleting and moving nodes.
 
 _For information on inputting data into nodes and working with their settings please see the [[page]]<br><br>_
 
@@ -41,32 +41,4 @@ Removing a node will remove its links to other nodes.
 Note that there is currently no backspace function and deleted nodes cannot be retrieved 
 
 
-### Pause
 
-Click pause icon to the left of the screen
-
-This freezes all automatic calculations and visual updates for the states.
-This is useful when you want to change multiple numbers or settings without the visuals constantly updating in real time.<br>
-
-While Pause is enabled, you can make changes without triggering recalculations. Once you press Play again, the automatic calculations resume and all visuals update based on your changes.
-
-
-### View icon 
-
-Click eye icon 
-
-Allows you to see the appearance of the network when no states have been marked as achieved (100%). this may be useful when ….
-
-<br>
-
-## Working with Nodes in the Network 
-
-
-
-### Creating Links between nodes 
-
-Hover over the outer edge of a node until the cursor becomes a plus icon (+)
-
-Click and drag and drop on another node to create a connection.
-
-Connections allow nodes to interact with and influence each other. If you have already made a link an error message will read “Edge Inavlid: This edge already exists!”
