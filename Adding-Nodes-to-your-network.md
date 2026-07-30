@@ -1,6 +1,8 @@
 <br> This page explains the basic functions of adding, naming, deleting and moving nodes.
 
-_For information on inputting data into nodes and working with their settings please see the [[page]]<br><br>_
+_For information on inputting data into nodes and working with their settings please see the [Node Functions: Inputting Causal Links
+](https://github.com/anotherstuart/OLCAtool-support/wiki/Node-Functions:-Inputting-Causal-Links) page
+<br><br>_
 
 ## Functions : Top left of the Screen
 
