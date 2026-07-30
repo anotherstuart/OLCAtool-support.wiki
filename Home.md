@@ -9,6 +9,6 @@ OLCAtool and this documentation (plus the [[network examples]] and associated so
 [[Getting started]]<br>
 [[Basic Functions]]<br>
 [[Adding Nodes to your network]]<br>
-[[Node Functions]]<br>
+[[Node Functions: Inputting Causal Links]]<br>
 [[Settings]] <br>
 
