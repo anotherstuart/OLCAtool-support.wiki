@@ -26,7 +26,7 @@ To set the initial likelihoods of a node click on the likelihood value for each 
 * The likelihoods for all states add up to exactly 1, if you do not do this an error message read "Each row must sum to 1."<br>
 
 When a node has other nodes feeding into it, its states appear as part of the relevant scenarios. 
-In this case, you need to enter the likelihood of each state being reached in the context of the other node's states. You input these liklihoods as decimals within the table format.<br>
+In this case, you need to enter the likelihood of each state being reached in the context of the other node's states. You input these likelihoods as decimals within the table format.<br>
 
 
 
